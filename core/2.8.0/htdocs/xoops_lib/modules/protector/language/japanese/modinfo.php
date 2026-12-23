@@ -124,5 +124,8 @@ if (defined('FOR_XOOPS_LANG_CHECKER') || !defined($constpref . '_LOADED')) {
     // 3.60
     define($constpref . '_ADMINSTATS', '概要');
     define($constpref . '_BANIP_TIME0DSC', '自動IP禁止の停止時間（秒）');
+    // 3.6.3
+    define($constpref . '_DISABLE_XMLRPC', 'XML-RPC');
+    define($constpref . '_DISABLE_XMLRPC_BUGS', 'XML-RPC と XOOPS 2.0.9.2 の脆弱性');
 }
 ?>

@@ -39,3 +39,9 @@ define('_XOOPS_EDITOR_SCEDITOR_WIDTH_PROMPT', '幅:');
 define('_XOOPS_EDITOR_SCEDITOR_HEIGHT_PROMPT', '高さ:');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI', 'Wikiリンク');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI_PROMPT', 'Wikiページ:');
+
+// ---- scaffolded for [japanese] from english/htdocs/class/xoopseditor/sceditor/language/english.php ----
+define('_XOOPS_EDITOR_SCEDITOR_MP3', 'MP3 オーディオ');
+define('_XOOPS_EDITOR_SCEDITOR_MP3_PROMPT', 'MP3 の URL (https://.../file.mp3):');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_FAILED', '画像をアップロードできませんでした:');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_TOOBIG', '画像が、この画像カテゴリで許可されているサイズを超えています。');

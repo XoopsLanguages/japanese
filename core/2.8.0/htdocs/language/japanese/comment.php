@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'コメントを無効にする');
 define('_CM_USER', '名前');
 define('_CM_EMAIL', 'メールアドレス');
 define('_CM_URL', 'ウェブサイト');
+
+// ---- scaffolded for [japanese] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'コメントを保存できませんでした。');

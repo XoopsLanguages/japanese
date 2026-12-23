@@ -58,3 +58,8 @@ define('_BANNERS_NO_ID', '有効なIDが検出されませんでした');
 //2.7.0
 
 define('_BANNERS_NO_FLASH', '>申し訳ありません。Flash (.swf) ファイルはサポートされなくなりました。最新の動画形式をご利用ください。');
+
+// ---- scaffolded for [japanese] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', 'バナークライアントエリアからログアウトしますか?');
+define('_BANNERS_LOGGED_OUT', 'バナークライアントエリアからログアウトしました。');
+define('_BANNERS_SEND_STATS_CONFIRM', 'バナー %d の統計を、アカウントのメールアドレスに送信しますか?');

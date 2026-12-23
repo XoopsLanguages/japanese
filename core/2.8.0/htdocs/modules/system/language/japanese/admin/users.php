@@ -149,3 +149,6 @@ define('_AM_SYSTEM_USERS_UNKNOWN_GROUP', '不明なグループ');
 
 //2.7.4
 define('_AM_SYSTEM_USERS_NO_SUCH_USER', 'そのようなユーザーは存在しません');
+
+// ---- scaffolded for [japanese] from english/htdocs/modules/system/language/english/admin/users.php ----
+define('_AM_SYSTEM_USERS_INVALID_EMAIL', 'メールアドレスが正しくありません');

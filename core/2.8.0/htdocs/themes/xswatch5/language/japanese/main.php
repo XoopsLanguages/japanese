@@ -116,4 +116,8 @@ define('THEME_OL_MEMBERS', 'メンバー');
 define('THEME_OL_MEMBER', 'メンバー');
 define('THEME_OL_GUESTS', 'ゲスト');
 define('THEME_OL_GUEST', 'ゲスト');
+
+// XOOPS 2.8.0
+define('THEME_TOOLBAR_MENUS', 'メニュー');
+define('THEME_TOOLBAR_LANGUAGES', '言語');
 ?>

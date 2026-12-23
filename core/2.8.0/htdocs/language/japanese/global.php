@@ -276,3 +276,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [japanese] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'パスワードを表示');
+define('_HIDE_PASSWORD', 'パスワードを非表示');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'アカウントを保存しませんでした: 現在のレベルを読み取れませんでした。もう一度お試しください。');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'アカウントを有効化しませんでした: 記憶されたデバイスを解除できませんでした。もう一度お試しください。');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'アカウントを保存しませんでした: その間に他のユーザーがレベルを変更しました。アカウントを再読み込みして、もう一度お試しください。');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'アカウントを保存できませんでした。');

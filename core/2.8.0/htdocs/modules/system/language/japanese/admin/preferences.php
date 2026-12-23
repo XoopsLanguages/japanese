@@ -321,3 +321,33 @@ define('_MD_AM_TWOFACTORMODE', '二要素認証');
 define('_MD_AM_TWOFACTORMODEDSC', '「オフ」はすべての第2要素の確認を一時停止しますが、各メンバーの登録は維持されます。「任意」はメンバーが認証アプリまたはメールコードを登録できるようにし、既に登録済みのメンバーには確認を求めます。');
 define('_MD_AM_TWOFACTORMODE_OFF', 'オフ(一時停止中)');
 define('_MD_AM_TWOFACTORMODE_OPTIONAL', '任意');
+
+// ---- scaffolded for [japanese] from english/htdocs/modules/system/language/english/admin/preferences.php ----
+define('_MD_AM_EDITORS', 'エディタ');
+define('_MD_AM_SCEDITOR_TOOLBAR', 'SCEditor ツールバーのボタン');
+define('_MD_AM_SCEDITOR_TOOLBARDSC', 'SCEditor のツールバーに表示するボタンです。標準の順序とグループ分けは維持されます。ボタンを非表示にするには選択を外してください。mp3 ボタンは、textsanitizer の config.php (xoops_data/configs/textsanitizer/) で mp3 拡張が有効な場合にのみ表示されます。');
+define('_MD_AM_SCEDITOR_PLUGINS', 'SCEditor プラグイン');
+define('_MD_AM_SCEDITOR_PLUGINSDSC', '読み込む SCEditor のオプションプラグインです: autosave (未送信のテキストを復元)、autoyoutube (貼り付けた YouTube リンクを動画に変換)、plaintext (プレーンテキストとして貼り付け)、undo (元に戻す/やり直しの履歴)。');
+define('_MD_AM_SCEDITOR_EMOTICONS', 'SCEditor で顔文字を有効にしますか?');
+define('_MD_AM_SCEDITOR_EMOTICONSDSC', '顔文字ボタンを表示し、入力中にスマイリーコードを画像に変換します。スマイリーは「システム」>「スマイリー」のものが使われます。');
+define('_MD_AM_SCEDITOR_RESIZE', 'SCEditor のサイズ変更を許可しますか?');
+define('_MD_AM_SCEDITOR_RESIZEDSC', 'ユーザーが下端をドラッグしてエディタのサイズを変更できるようにします。');
+define('_MD_AM_SCEDITOR_AUTOEXPAND', '内容に合わせて SCEditor を拡大しますか?');
+define('_MD_AM_SCEDITOR_AUTOEXPANDDSC', 'テキストが増えるにつれて、エディタを自動的に高くします。');
+define('_MD_AM_SCEDITOR_SPELLCHECK', 'SCEditor でスペルチェックを有効にしますか?');
+define('_MD_AM_SCEDITOR_SPELLCHECKDSC', '入力中にブラウザのスペルチェックを使用します。');
+define('_MD_AM_SCEDITOR_WIDTH', 'SCEditor の幅');
+define('_MD_AM_SCEDITOR_WIDTHDSC', '既定の幅です (例: 100% または 600px)。独自の幅を設定しているモジュールでは、その設定が優先されます。');
+define('_MD_AM_SCEDITOR_HEIGHT', 'SCEditor の高さ');
+define('_MD_AM_SCEDITOR_HEIGHTDSC', '既定の高さです (例: 400px)。独自の高さを設定しているモジュールでは、その設定が優先されます。');
+define('_MD_AM_SCEDITOR_DRAGDROPCAT', 'SCEditor の画像ドロップ先カテゴリ');
+define('_MD_AM_SCEDITOR_DRAGDROPCATDSC', 'エディタにドロップまたは貼り付けた画像を受け取る画像カテゴリの ID です (「システム」>「画像」を参照)。0 にすると無効になります。ログイン済みで、そのカテゴリへのアップロードが許可されているユーザーのみ、画像をドロップできます。');
+
+// XOOPS 2.8.0
+define('_MD_AM_SAMESITE_LAX', 'Lax');
+define('_MD_AM_SAMESITE_STRICT', 'Strict');
+define('_MD_AM_SAMESITE_NONE', 'None');
+define('_MD_AM_MAILER_SMTP', 'SMTP');
+define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
+define('_MD_AM_MAILER_QMAIL', 'qmail');
+define('_MD_AM_MODULE_THEME_SITE', '— サイトの既定 —');

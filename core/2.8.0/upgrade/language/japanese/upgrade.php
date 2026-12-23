@@ -37,3 +37,6 @@ define('_CONTINUE', '続行');
 define('XOOPS_ERROR_ENCOUNTERED', 'エラー');
 define('XOOPS_ERROR_SEE_BELOW', '以下のメッセージを確認してください。');
 define('_FILE_ACCESS_ERROR', 'ファイル %s にアクセスできませんでした');
+
+// ---- scaffolded for [japanese] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', 'ナビゲーションの切り替え');

@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', 'リンク');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', 'アイテム');
+
+// ---- scaffolded for [japanese] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', 'インストール済みのバージョンに該当する公開済みのセキュリティアドバイザリはありません (Packagist で確認)。');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', 'アドバイザリの確認は利用できません。');

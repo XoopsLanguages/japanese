@@ -56,3 +56,9 @@ define('_OXYGEN_HELP_DESC_3', 'XOOPS の使用に関するヘルプと詳細情�
 
 //2.7.0
 define('_OXYGEN_COMPOSER_PACKAGES', 'Composer パッケージ');
+
+// ---- scaffolded for [japanese] from english/htdocs/modules/system/themes/default/language/english/admin.php ----
+define('_OXYGEN_EDITORS', 'エディタ');
+define('_OXYGEN_DARK_MODE', 'ダークモード');
+define('_OXYGEN_COMPOSER_ADVISORIES_NONE', 'インストール済みのバージョンに該当する公開済みのセキュリティアドバイザリはありません (Packagist で確認)。');
+define('_OXYGEN_COMPOSER_ADVISORIES_UNAVAILABLE', 'アドバイザリの確認は利用できません。');

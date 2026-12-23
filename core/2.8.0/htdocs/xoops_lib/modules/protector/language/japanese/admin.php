@@ -12,7 +12,7 @@ define('_AM_TH_AGENT', 'エージェント');
 define('_AM_TH_TYPE', 'タイプ');
 define('_AM_TH_DESCRIPTION', '説明');
 define('_AM_TH_BADIPS', '不正IP<br><br><span style="font-weight:normal;">各IPを1行ずつ記述<br>空欄はすべてのIPが許可されます</span>');
-define('_AM_TH_GROUP1IPS', 'グループ=1で許可されるIP<br><br><span style="font-weight:normal;">各IPを1行ずつ記述。<br>192.168. は 192.168.* を意味します<br>空欄はすべてのIPが許可されます</span>');
+define('_AM_TH_GROUP1IPS', 'グループ 1 の許可 IP<br><br><span style="font-weight:normal;">1 行につき 1 つのアドレスまたはプレフィックスを入力してください。プレフィックスはドットまたはコロンで終わります (192.168. や 2001:db8:)。<br>現在の IP を含めるか、すべての IP を許可するには空欄にしてください。</span>');
 define('_AM_LABEL_COMPACTLOG', 'ログの圧縮');
 define('_AM_BUTTON_COMPACTLOG', '圧縮する！');
 define('_AM_JS_COMPACTLOGCONFIRM', '重複する（IP、タイプ）のレコードが削除されます');
@@ -73,3 +73,6 @@ define('_AM_ADMINSTATS_LAST_MONTH', '先月');
 define('_AM_ADMINSTATS_LAST_WEEK', '先週');
 define('_AM_ADMINSTATS_LAST_DAY', '昨日');
 define('_AM_ADMINSTATS_LAST_HOUR', '過去1時間');
+
+// ---- scaffolded for [japanese] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', 'どちらのリストも保存されませんでした。現在の IP を含む有効なグループ 1 のアドレスまたはプレフィックスを入力するか、すべての IP を許可するには空欄にしてください。');

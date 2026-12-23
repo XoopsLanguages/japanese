@@ -75,3 +75,7 @@ define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'レコード');
 define('_AM_SYSTEM_MAINTENANCE_TIPS', '<ul>
 <li>XOOPS インストールの簡易メンテナンスを実行できます：キャッシュとセッションのクリア、テーブルのメンテナンスなど</li>
 </ul>');
+
+// ---- scaffolded for [japanese] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'ダンプ用ディレクトリを作成または保護できなかったため、ダンプは書き込まれませんでした。');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'ダンプは書き込まれましたが、パーミッションを所有者のみ (0600) に制限できませんでした。サーバー上に残す前にファイルを確認してください。');

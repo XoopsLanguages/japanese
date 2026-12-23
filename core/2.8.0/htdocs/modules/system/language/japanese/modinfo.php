@@ -89,7 +89,7 @@ define('_MI_DEFAULT_NOTIFICATION_METHOD_PM', 'プライベートメッセージ'
 define('_MI_SYSTEM_MENUS_ACTIVE', 'メニュー システムを有効にする');
 define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'サイト ナビゲーション用の組み込みメニュー管理システムを有効にする');
 
-//2.8.0
+// XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', '言語管理を有効にする');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'ロケールレジストリ、言語パック、ヘルスチェック、サイトの翻訳オーバーライドを管理します。');
 define('_MI_SYSTEM_BNAME14', '言語切り替え');

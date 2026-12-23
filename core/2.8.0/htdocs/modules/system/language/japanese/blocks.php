@@ -48,3 +48,13 @@ define('_MB_SYSTEM_REMEMBERME', 'ログイン情報を記憶');
 define('_MB_SYSTEM_BLOCK_HEIGHT', 'ブロックの高さ（行数）');
 // 2.7.0
 define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', '「保留中のコンテンツ」ブロックはXOOPS 2.5.11以降で非推奨です。Waitingモジュールを使用してください');
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', '言語');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', '言語の表示形式');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', '国旗のグリッド');
+define('_MB_SYSTEM_LANGUAGE_BOTH', '国旗と現地語名');
+define('_MB_SYSTEM_LANGUAGE_NAMES', '現地語名のみ');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'ドロップダウン');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', '列数 (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', '国旗の幅(ピクセル、16–48)');

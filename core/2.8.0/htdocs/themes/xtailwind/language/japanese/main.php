@@ -37,3 +37,33 @@ define('THEME_INBOX_LINK', 'ここをクリックして受信箱を確認して�
 
 // Toolbar
 define('THEME_TOOLBAR_EDIT_THIS_BLOCK', 'このブロックを編集');
+
+// XOOPS 2.8.0
+define('THEME_TOOLBAR_SHOW_BLOCK_EDIT', 'ブロック編集');
+define('THEME_TOOLBAR_SETTINGS', '設定');
+define('THEME_TOOLBAR_SYSTEM_CONFIG', 'システム設定');
+define('THEME_TOOLBAR_PREFERENCES', '一般設定');
+define('THEME_TOOLBAR_SYSTEM_MODULE', 'システムモジュール');
+define('THEME_TOOLBAR_GENERAL_SETTINGS', '全般設定');
+define('THEME_TOOLBAR_MENUS', 'メニュー');
+define('THEME_TOOLBAR_LANGUAGES', '言語');
+define('THEME_TOOLBAR_TOOLS', 'ツール');
+define('THEME_TOOLBAR_SYSTEM_OPTIONS', 'システムオプション');
+define('THEME_TOOLBAR_MODULES', 'モジュール');
+define('THEME_TOOLBAR_BLOCKS', 'ブロック');
+define('THEME_TOOLBAR_TEMPLATES', 'テンプレート');
+define('THEME_TOOLBAR_MAINTENANCE', 'メンテナンス');
+define('THEME_TOOLBAR_DEBUGMODE', 'デバッグモード');
+define('THEME_TOOLBAR_THIS_MODULE', 'このモジュール');
+define('THEME_TOOLBAR_USER_TOOLS', 'ユーザー');
+define('THEME_TOOLBAR_USERS', 'ユーザー一覧');
+define('THEME_TOOLBAR_GROUPS', 'グループ');
+define('THEME_TOOLBAR_RANKS', 'ランク');
+define('THEME_TOOLBAR_FIND', '検索');
+define('THEME_TOOLBAR_MAIL', 'メール');
+define('THEME_TOOLBAR_COMMENTS', 'コメント');
+define('THEME_TOOLBAR_IMAGE_TOOLS', '画像');
+define('THEME_TOOLBAR_IMAGES', '画像一覧');
+define('THEME_TOOLBAR_AVATARS', 'アバター');
+define('THEME_TOOLBAR_SMILIES', 'スマイリー');
+define('THEME_TOOLBAR_BANNERS', 'バナー');

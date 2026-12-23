@@ -19,7 +19,7 @@ $content = '
 <h3>要件</h3>
 <ul>
     <li>WWW サーバー (<a href="https://www.apache.org/" rel="external">Apache</a>, <a href="https://www.nginx.com/" rel="external">NGINX</a>, IIS, etc)</li>
-    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.2 以上、8.4+ を推奨</li>
+    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.4 以上、8.5+ を推奨</li>
     <li><a href="https://www.mysql.com/" rel="external">MySQL</a> 5.7.8 以上、8.4.5+ を推奨 </li>
 </ul>
 <h3>インストール前の準備</h3>

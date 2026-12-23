@@ -139,3 +139,21 @@ define('_US_DESCRIPTIONMAX', '最大文字数: %s');
 // XOOPS 2.7.3
 define('_US_SURETOLOGOUT', '本当にログアウトしますか？');
 
+
+// ---- scaffolded for [japanese] from english/htdocs/language/english/user.php ----
+define('_US_PWDBADCHAR', 'パスワードに使用できない文字が含まれています。');
+define('_US_PWDTOOLONG', 'パスワードが最大文字数を超えています。');
+define('_US_FORGETDEVICES', '記憶されたデバイスを解除');
+define('_US_FORGETDEVICES_CONFIRM', 'このアカウントを記憶しているすべてのデバイスで、自動サインインを停止しますか? 各デバイスでは次回パスワードの入力が必要になります。他のデバイスで既に開いているセッションは、終了するまで有効です。それらも終了させるには、パスワードを変更してください。');
+define('_US_FORGETDEVICES_DONE', '記憶されたデバイスを解除しました。各デバイスでは次回パスワードの入力が必要になります。');
+define('_US_FORGETDEVICES_FAILED', '記憶されたデバイスを解除できませんでした。後でもう一度お試しください。');
+define('_US_REMEMBER_NOT_CLEARED', 'このデバイスの記憶されたサインインを、サーバー側で解除できませんでした。所有者はアカウント設定の「記憶されたデバイスを解除」で停止できます。');
+define('_US_LOGOUT_UNCONFIRMED', 'このデバイスはログアウトしましたが、記憶されたサインインが取り消されたことをサイトで確認できませんでした。Cookie がコピーされた可能性がある場合は、「記憶されたデバイスを解除」を使用するか、パスワードを変更してください。');
+define('_US_REMEMBER_NOT_SAVED', 'サインインしましたが、このデバイスを記憶できませんでした。次回はパスワードの入力が必要です。');
+
+// XOOPS 2.8.0
+define('_US_GROUP_ADMIN', 'ウェブマスター');
+define('_US_GROUP_USERS', '登録ユーザー');
+define('_US_GROUP_ANONYMOUS', '匿名ユーザー');
+define('_US_LANGUAGE', '言語');
+define('_US_LANGUAGE_DESC', 'アカウントで使用する言語を選択してください。');
