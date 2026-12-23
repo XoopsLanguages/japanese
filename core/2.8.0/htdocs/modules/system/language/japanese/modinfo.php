@@ -92,4 +92,5 @@ define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'サイト ナビゲーション用の組
 // XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', '言語管理を有効にする');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'ロケールレジストリ、言語パック、ヘルスチェック、サイトの翻訳オーバーライドを管理します。');
+define('_MI_SYSTEM_PREFERENCE_BROWSER_LANGUAGE', 'ブラウザの言語で開始');
 define('_MI_SYSTEM_BNAME14', '言語切り替え');
